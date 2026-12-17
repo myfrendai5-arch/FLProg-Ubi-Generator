@@ -1,0 +1,42 @@
+appId: ru.ubiforge.desktop
+productName: UBI Forge
+copyright: Copyright © 2026 UBI Forge contributors
+compression: normal
+asar: true
+npmRebuild: false
+directories:
+  output: release
+  buildResources: build
+extraMetadata:
+  main: electron/main.cjs
+  name: ubi-forge-desktop
+  version: 1.5.1
+  description: Desktop generator of FLProg 9.7.1 user blocks from Arduino sketches
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+  - build/icon.png
+win:
+  target:
+    - target: portable
+      arch:
+        - x64
+  requestedExecutionLevel: asInvoker
+  signAndEditExecutable: false
+portable:
+  artifactName: UBI-Forge-${version}-Windows-x64.${ext}
+  unpackDirName: UBI Forge
+  useZip: true
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: UBI Forge
+  artifactName: UBI-Forge-Setup-${version}-Windows-x64.${ext}
+linux:
+  target: []
+mac:
+  target: []

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
+  "applicationId": "ru.ubiforge.neutralino",
+  "applicationName": "UBI Forge",
+  "description": "Compact offline generator of FLProg 9.7.1 user blocks",
+  "author": "UBI Forge contributors",
+  "copyright": "Copyright © 2026 UBI Forge contributors",
+  "applicationIcon": "build/icon.png",
+  "version": "1.5.1",
+  "defaultMode": "window",
+  "port": 0,
+  "documentRoot": "/neutralino/resources/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "singlePageServe": true,
+  "dataLocation": "system",
+  "storageLocation": "system",
+  "logging": {
+    "enabled": false,
+    "writeToLogFile": false
+  },
+  "nativeAllowList": [
+    "app.*",
+    "events.*",
+    "debug.log",
+    "os.execCommand",
+    "os.showOpenDialog",
+    "os.showSaveDialog",
+    "os.showFolderDialog",
+    "os.getPath",
+    "os.getEnv",
+    "os.open",
+    "filesystem.createDirectory",
+    "filesystem.writeFile",
+    "filesystem.writeBinaryFile",
+    "filesystem.readFile",
+    "filesystem.getStats"
+  ],
+  "commandAllowList": [
+    "arduino-cli",
+    "*arduino-cli.exe",
+    "where.exe"
+  ],
+  "modes": {
+    "window": {
+      "title": "UBI Forge — генератор блоков FLProg",
+      "width": 1500,
+      "height": 920,
+      "minWidth": 1100,
+      "minHeight": 720,
+      "center": true,
+      "icon": "/neutralino/resources/icon.png",
+      "enableInspector": false,
+      "openInspectorOnStartup": false,
+      "borderless": false,
+      "maximize": false,
+      "fullScreen": false,
+      "alwaysOnTop": false,
+      "hidden": false,
+      "resizable": true,
+      "exitProcessOnClose": true,
+      "useSavedState": true,
+      "useLogicalPixels": true,
+      "injectGlobals": true,
+      "newWindowPolicy": "browser"
+    }
+  },
+  "cli": {
+    "binaryName": "UBI-Forge-Neutralino",
+    "resourcesPath": "/neutralino/resources/",
+    "distributionPath": "/neutralino-dist/",
+    "binaryVersion": "6.11.0",
+    "clientVersion": "6.11.0"
+  }
+}
