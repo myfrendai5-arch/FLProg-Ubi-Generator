@@ -1,0 +1,11 @@
+{
+  "application": "UBI Forge 1.3.1 CompileCenter render",
+  "runAt": "2026-12-17T17:24:48.314Z",
+  "passed": true,
+  "configurations": [
+    "defaults",
+    "empty workspace",
+    "unsafe user input"
+  ],
+  "realArduinoCliExecution": false
+}

@@ -1,0 +1,786 @@
+{
+  "application": "UBI Forge 1.1 Reliability",
+  "runAt": "2026-12-17T17:24:44.968Z",
+  "cases": 16,
+  "assertions": 70,
+  "failed": 0,
+  "results": [
+    {
+      "caseId": "basic-interface",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Вход command распознан",
+          "ok": true,
+          "actual": "input"
+        },
+        {
+          "label": "Выход result распознан",
+          "ok": true,
+          "actual": "output"
+        },
+        {
+          "label": "Параметр period распознан",
+          "ok": true,
+          "actual": "parameter"
+        },
+        {
+          "label": "Функция twice(): int",
+          "ok": true,
+          "actual": "int"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhc3_c_b0c3c109",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 24,
+      "xmlBytes": 18256,
+      "runAt": 1797528284947
+    },
+    {
+      "caseId": "tft-struct-function",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "AppValues сохранён как тип",
+          "ok": true,
+          "actual": "struct + объект в Declare"
+        },
+        {
+          "label": "Тип получил безопасный anchor",
+          "ok": true,
+          "actual": "anchor присутствует"
+        },
+        {
+          "label": "drawScreen имеет тип void",
+          "ok": true,
+          "actual": "void"
+        },
+        {
+          "label": "Нет h > void",
+          "ok": true,
+          "actual": "фрагмент include не попал в сигнатуру"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhck_m_6d5b5ab3",
+          "level": "info",
+          "title": "Зависимость: TFT_eSPI.h",
+          "detail": "Библиотека должна быть установлена в Arduino IDE, которую использует FLProg. Генератор не создаёт фиктивные файлы библиотек.",
+          "section": "declare"
+        },
+        {
+          "id": "diag_mxrtxhck_n_59bbd375",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhck_o_0a428fde",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 3,
+      "xmlBytes": 14282,
+      "runAt": 1797528284950
+    },
+    {
+      "caseId": "preprocessor-gfxff",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "#error сохранён дословно",
+          "ok": true,
+          "actual": "#error \"Enable LOAD_GFXFF in TFT_eSPI User_Setup.h to use GFXFF fonts\""
+        },
+        {
+          "label": "Нет суффикса после строки #error",
+          "ok": true,
+          "actual": "суффикс не найден"
+        },
+        {
+          "label": "Anchor для каждой директивы",
+          "ok": true,
+          "actual": "3 из 3"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcm_11_4affda14",
+          "level": "warning",
+          "title": "TFT_eSPI: требуется LOAD_GFXFF",
+          "detail": "В активном User_Setup.h раскомментируйте #define LOAD_GFXFF. Директива #error будет сохранена без суффикса экземпляра FLProg.",
+          "section": "declare"
+        },
+        {
+          "id": "diag_mxrtxhcm_12_c789000c",
+          "level": "warning",
+          "title": "Условная компиляция требует проверки",
+          "detail": "3 директив препроцессора будут сохранены как текст Declare. Проверьте итоговый .ino после компиляции FLProg.",
+          "section": "declare"
+        },
+        {
+          "id": "diag_mxrtxhcm_13_55314e90",
+          "level": "info",
+          "title": "Зависимость: TFT_eSPI.h",
+          "detail": "Библиотека должна быть установлена в Arduino IDE, которую использует FLProg. Генератор не создаёт фиктивные файлы библиотек.",
+          "section": "declare"
+        },
+        {
+          "id": "diag_mxrtxhcm_14_4aa97ade",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhcm_15_674b9ffb",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 13184,
+      "runAt": 1797528284951
+    },
+    {
+      "caseId": "constructor-parameters",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Аргументы конструктора сохранены",
+          "ok": true,
+          "actual": "DHT dht(DhtPin, DHT22);"
+        },
+        {
+          "label": "DhtPin стал параметром",
+          "ok": true,
+          "actual": "parameter"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhco_1f_8ad0ddb0",
+          "level": "info",
+          "title": "Зависимость: DHT.h",
+          "detail": "Библиотека должна быть установлена в Arduino IDE, которую использует FLProg. Генератор не создаёт фиктивные файлы библиотек.",
+          "section": "declare"
+        },
+        {
+          "id": "diag_mxrtxhco_1g_933c351a",
+          "level": "info",
+          "title": "Экземпляры: объект dht",
+          "detail": "Убедитесь, что каждый экземпляр получает собственные параметры конструктора. Для общего драйвера ограничьте блок одним экземпляром.",
+          "section": "declare"
+        }
+      ],
+      "durationMs": 3,
+      "xmlBytes": 14666,
+      "runAt": 1797528284953
+    },
+    {
+      "caseId": "arrays-pointers",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Массив сохранён",
+          "ok": true,
+          "actual": "samples[SAMPLE_COUNT]"
+        },
+        {
+          "label": "Указатель сохранён",
+          "ok": true,
+          "actual": "cursor = nullptr"
+        },
+        {
+          "label": "Квалификатор const сохранён",
+          "ok": true,
+          "actual": "const float scale"
+        },
+        {
+          "label": "Сложные объявления не стали контактами",
+          "ok": true,
+          "actual": "2 внутренних элементов, 0 контактов"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcq_1q_fa611674",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhcq_1r_fe0f8dc1",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 12118,
+      "runAt": 1797528284955
+    },
+    {
+      "caseId": "multiline-signature",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "elapsed найден",
+          "ok": true,
+          "actual": "elapsed"
+        },
+        {
+          "label": "Тип uint32_t сохранён",
+          "ok": true,
+          "actual": "uint32_t"
+        },
+        {
+          "label": "Тело функции сохранено",
+          "ok": true,
+          "actual": "millis() - from"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcr_1x_65fcc8a8",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhcr_1y_311d4ec8",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 11642,
+      "runAt": 1797528284955
+    },
+    {
+      "caseId": "string-snapshot",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Снимок String создан",
+          "ok": true,
+          "actual": "String snapshot"
+        },
+        {
+          "label": "Комментарий не изменён",
+          "ok": true,
+          "actual": "комментарий сохранён"
+        },
+        {
+          "label": "Литерал topic не заменён",
+          "ok": true,
+          "actual": "строка сохранена"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhct_25_89ea212a",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        },
+        {
+          "id": "diag_mxrtxhct_26_7edbe06e",
+          "level": "error",
+          "title": "Некорректное значение параметра topic",
+          "detail": "«\"meteo/temp\"» нельзя записать в числовое поле SIXX. Исправьте значение по умолчанию.",
+          "portId": "port_mxrtxhcs_22_5024a475"
+        }
+      ],
+      "durationMs": 2,
+      "xmlBytes": 13622,
+      "runAt": 1797528284957
+    },
+    {
+      "caseId": "native-parameters",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Снимки отсутствуют",
+          "ok": true,
+          "actual": "нет __ubi_param_period"
+        },
+        {
+          "label": "Параметр используется напрямую",
+          "ok": true,
+          "actual": "родной идентификатор period"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcu_2e_c8a92630",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhcu_2f_862d50d5",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 11890,
+      "runAt": 1797528284958
+    },
+    {
+      "caseId": "shadowed-parameter",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Затенение обнаружено",
+          "ok": true,
+          "actual": "Параметр period затенён в Loop"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcu_2m_689b9249",
+          "level": "error",
+          "title": "Параметр period затенён в Loop",
+          "detail": "Локальная переменная имеет то же имя. Переименуйте её или параметр: текстовая подстановка FLProg иначе повредит объявление.",
+          "section": "loop",
+          "portId": "port_mxrtxhcu_2i_0fb56899"
+        },
+        {
+          "id": "diag_mxrtxhcu_2n_fc94ba34",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhcu_2o_d1c15850",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 10830,
+      "runAt": 1797528284959
+    },
+    {
+      "caseId": "multi-no-isolation",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Повторные объявления обнаружены",
+          "ok": true,
+          "actual": "2 замечаний"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcv_2t_270f7c9f",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhcv_2u_0a2d0efe",
+          "level": "error",
+          "title": "Экземпляры: повторное объявление marker",
+          "detail": "В Setup объявлена локальная переменная marker, а изоляция отключена. Второй экземпляр создаст конфликт в общей функции Arduino.",
+          "section": "setup"
+        },
+        {
+          "id": "diag_mxrtxhcv_2v_c52c3530",
+          "level": "error",
+          "title": "Экземпляры: повторное объявление counter",
+          "detail": "В Loop объявлена локальная переменная counter, а изоляция отключена. Второй экземпляр создаст конфликт в общей функции Arduino.",
+          "section": "loop"
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 8460,
+      "runAt": 1797528284960
+    },
+    {
+      "caseId": "multi-shared-resources",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Общие ресурсы обнаружены",
+          "ok": true,
+          "actual": "Экземпляры: общий ресурс attachInterrupt(); Экземпляры: общий ресурс ledcSetup(); Экземпляры: общий ресурс ledcAttachPin(); Экземпляры: общий ресурс Wire.begin()"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcx_33_efbc9278",
+          "level": "info",
+          "title": "Зависимость: Wire.h",
+          "detail": "Библиотека должна быть установлена в Arduino IDE, которую использует FLProg. Генератор не создаёт фиктивные файлы библиотек.",
+          "section": "declare"
+        },
+        {
+          "id": "diag_mxrtxhcx_34_21542be7",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhcx_35_0d9f73ea",
+          "level": "warning",
+          "title": "Экземпляры: общий ресурс attachInterrupt()",
+          "detail": "Назначьте разные GPIO и обработчики либо ограничьте блок одним экземпляром.",
+          "section": "setup"
+        },
+        {
+          "id": "diag_mxrtxhcx_36_48263595",
+          "level": "warning",
+          "title": "Экземпляры: общий ресурс ledcSetup()",
+          "detail": "Проверьте уникальность каналов LEDC и частоту каждого экземпляра.",
+          "section": "setup"
+        },
+        {
+          "id": "diag_mxrtxhcx_37_f44d188f",
+          "level": "warning",
+          "title": "Экземпляры: общий ресурс ledcAttachPin()",
+          "detail": "Канал LEDC не должен одновременно назначаться разными экземплярами.",
+          "section": "setup"
+        },
+        {
+          "id": "diag_mxrtxhcx_38_73be69d4",
+          "level": "warning",
+          "title": "Экземпляры: общий ресурс Wire.begin()",
+          "detail": "Шина I²C общая. Повторный begin допустим не для всех конфигураций; задайте общую инициализацию.",
+          "section": "setup"
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 13248,
+      "runAt": 1797528284961
+    },
+    {
+      "caseId": "single-instance-lock",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "notCanManyUse=True сериализован",
+          "ok": true,
+          "actual": "один экземпляр"
+        },
+        {
+          "label": "Изоляция не требуется в одиночном режиме",
+          "ok": true,
+          "actual": "конфликт экземпляров не применяется"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcx_3d_7fe9fc9f",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 8468,
+      "runAt": 1797528284961
+    },
+    {
+      "caseId": "comments-literals",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Только realTask распознан",
+          "ok": true,
+          "actual": "realTask"
+        },
+        {
+          "label": "Фигурные скобки в строке сохранены",
+          "ok": true,
+          "actual": "литерал сохранён"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcy_3k_a4c336b0",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 12996,
+      "runAt": 1797528284962
+    },
+    {
+      "caseId": "disabled-output",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Порт отключён",
+          "ok": true,
+          "actual": "false"
+        },
+        {
+          "label": "Переменная осталась в Declare",
+          "ok": true,
+          "actual": "int result = 0;"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcz_3p_cbf9b54a",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhcz_3q_1ca42757",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 9220,
+      "runAt": 1797528284963
+    },
+    {
+      "caseId": "identifier-rename",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "Новый идентификатор в коде",
+          "ok": true,
+          "actual": "filteredValue = analogRead(A0);"
+        },
+        {
+          "label": "Литерал не изменён",
+          "ok": true,
+          "actual": "int filteredValue = 0; // out: sensorValue остаётся в описании\nconst char *label = \"sensorValue\";"
+        },
+        {
+          "label": "Комментарий не изменён",
+          "ok": true,
+          "actual": "int filteredValue = 0; // out: sensorValue остаётся в описании\nconst char *label = \"sensorValue\";"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhcz_3w_1d44bb8a",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 2,
+      "xmlBytes": 11568,
+      "runAt": 1797528284965
+    },
+    {
+      "caseId": "typedef-rejection",
+      "status": "passed",
+      "assertions": [
+        {
+          "label": "SIXX и внутренние проверки пройдены",
+          "ok": true,
+          "actual": "все проверки"
+        },
+        {
+          "label": "Нет повреждённой сигнатуры h >",
+          "ok": true,
+          "actual": "сигнатуры функций"
+        },
+        {
+          "label": "typedef struct обнаружен",
+          "ok": true,
+          "actual": "Неподдерживаемый typedef struct"
+        }
+      ],
+      "diagnostics": [
+        {
+          "id": "diag_mxrtxhd1_44_133bc696",
+          "level": "error",
+          "title": "Неподдерживаемый typedef struct",
+          "detail": "FLProg Code Basic требует форму struct Name { … }; вместо typedef struct { … } Name;.",
+          "section": "declare"
+        },
+        {
+          "id": "diag_mxrtxhd1_45_eee5d857",
+          "level": "info",
+          "title": "У блока нет выходов",
+          "detail": "Это нормально для исполнительных блоков. Если нужны данные наружу, назначьте переменной роль «Выход»."
+        },
+        {
+          "id": "diag_mxrtxhd1_46_b40eb60f",
+          "level": "info",
+          "title": "Экземпляры: явных конфликтов не найдено",
+          "detail": "Локальные области изолированы, аппаратные ресурсы и повторные объявления не обнаружены. Реальную проверку всё равно нужно выполнить в FLProg с двумя экземплярами."
+        }
+      ],
+      "durationMs": 1,
+      "xmlBytes": 10264,
+      "runAt": 1797528284965
+    }
+  ]
+}

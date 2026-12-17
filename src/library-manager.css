@@ -1,0 +1,45 @@
+.library-manager { display: flex; flex-direction: column; gap: 12px; }
+.library-manager__toolbar { display: flex; align-items: flex-end; gap: 6px; }
+.library-manager__toolbar > .field { min-width: 220px; flex: 1; }
+.library-requirements, .library-actions { overflow: hidden; border: 1px solid var(--line); border-radius: 7px; background: var(--panel); }
+.library-requirements { padding: 14px; }
+.library-actions { padding: 14px; }
+.library-manager__layout { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 12px; align-items: start; }
+.library-requirements__list { max-height: 510px; margin-top: 10px; overflow-y: auto; }
+.library-requirements__list button { width: 100%; min-height: 63px; padding: 9px; display: flex; align-items: flex-start; gap: 7px; color: var(--muted); background: transparent; border: 0; border-top: 1px solid var(--line-soft); text-align: left; }
+.library-requirements__list button:hover { background: var(--panel-raised); }
+.library-requirements__list button.is-selected { background: #15251e; box-shadow: inset 2px 0 var(--mint); }
+.library-requirements__list button > span { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.library-requirements__list code { color: var(--blue); font-size: 9px; }
+.library-requirements__list strong { color: var(--text-soft); font-size: 9px; font-weight: 550; }
+.library-requirements__list small { color: var(--faint); font-size: 7px; line-height: 1.4; }
+.library-requirements__list em { color: var(--faint); font-family: var(--mono); font-size: 7px; font-style: normal; }
+.library-manager__empty { min-height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; color: var(--faint); font-size: 9px; text-align: center; }
+.library-actions > .field { margin-top: 12px; }
+.library-actions__note { margin: 9px 0; color: var(--muted); font-size: 9px; line-height: 1.5; }
+.library-actions__buttons { display: flex; gap: 6px; flex-wrap: wrap; }
+.library-actions__web { padding: 10px; display: flex; align-items: flex-start; gap: 7px; color: var(--amber); background: #1c1912; border: 1px solid #3b3223; border-radius: 5px; }
+.library-actions__web span { color: #a99d7e; font-size: 9px; line-height: 1.5; }
+.install-confirmation { margin-top: 12px; padding: 11px; display: flex; align-items: flex-start; gap: 9px; color: var(--amber); border: 1px solid #4c4026; border-radius: 6px; background: #201b11; }
+.install-confirmation > div { min-width: 0; flex: 1; }
+.install-confirmation strong { color: #dfc58b; font-size: 10px; }
+.install-confirmation p { margin: 6px 0; color: #ad9e7b; font-size: 9px; line-height: 1.5; }
+.install-confirmation code { padding: 6px; display: block; overflow-x: auto; color: var(--text-soft); background: #12120d; border-radius: 3px; font-size: 8px; }
+.install-confirmation > div > div { margin-top: 9px; display: flex; gap: 5px; }
+.library-manager__error { margin-top: 10px; padding: 9px; display: flex; gap: 7px; color: var(--red); background: #211518; border: 1px solid #47282e; border-radius: 5px; font-size: 9px; }
+.library-command-result { margin-top: 11px; overflow: hidden; border: 1px solid var(--line-soft); border-radius: 5px; }
+.library-command-result > div { padding: 5px 8px; display: flex; justify-content: space-between; align-items: center; }
+.library-command-result strong { padding: 7px 9px; display: flex; align-items: center; gap: 5px; color: var(--text-soft); font-size: 8px; }
+.library-command-result pre { max-height: 240px; margin: 0; padding: 9px; overflow: auto; color: #aebfc8; background: #0a1117; font-size: 8px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+.library-command-result.is-success { border-color: #315447; }
+.library-command-result.is-success strong { color: var(--mint); }
+.library-command-result.is-error { border-color: #4b2a31; }
+.library-command-result.is-error strong { color: var(--red); }
+.library-manager__footer { display: flex; align-items: center; gap: 6px; color: var(--faint); font-size: 8px; }
+.library-manager__footer svg { color: var(--mint); }
+@media (max-width: 800px) {
+  .library-manager__toolbar { align-items: stretch; flex-wrap: wrap; }
+  .library-manager__toolbar > .field { flex-basis: 100%; }
+  .library-manager__layout { grid-template-columns: 1fr; }
+  .library-requirements__list { max-height: 250px; }
+}

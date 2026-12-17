@@ -1,0 +1,19 @@
+{
+  "application": "UBI Forge 1.3 Arduino CLI bridge",
+  "runAt": "2026-12-17T17:24:47.333Z",
+  "passed": true,
+  "mockProcess": true,
+  "realEsp32ToolchainUsed": false,
+  "checks": [
+    "directory",
+    "sketch write",
+    "arguments",
+    "success exit",
+    "failure exit",
+    "stdout/stderr",
+    "argument parsing",
+    "shell rejection",
+    "FQBN validation"
+  ],
+  "commandsExecuted": 2
+}

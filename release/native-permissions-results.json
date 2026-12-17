@@ -1,0 +1,41 @@
+{
+  "application": "UBI Forge native permissions",
+  "runAt": "2026-12-17T17:24:50.396Z",
+  "passed": true,
+  "methodsUsed": [
+    "filesystem.createDirectory",
+    "filesystem.getStats",
+    "filesystem.readFile",
+    "filesystem.writeBinaryFile",
+    "filesystem.writeFile",
+    "os.execCommand",
+    "os.getPath",
+    "os.showFolderDialog",
+    "os.showOpenDialog",
+    "os.showSaveDialog"
+  ],
+  "missing": [],
+  "nativeAllowList": [
+    "app.*",
+    "events.*",
+    "debug.log",
+    "os.execCommand",
+    "os.showOpenDialog",
+    "os.showSaveDialog",
+    "os.showFolderDialog",
+    "os.getPath",
+    "os.getEnv",
+    "os.open",
+    "filesystem.createDirectory",
+    "filesystem.writeFile",
+    "filesystem.writeBinaryFile",
+    "filesystem.readFile",
+    "filesystem.getStats"
+  ],
+  "commandAllowList": [
+    "arduino-cli",
+    "*arduino-cli.exe",
+    "where.exe"
+  ],
+  "windowsRuntimeTested": false
+}

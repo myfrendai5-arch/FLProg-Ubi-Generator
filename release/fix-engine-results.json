@@ -1,0 +1,19 @@
+{
+  "application": "UBI Forge 1.4 Fix Engine",
+  "runAt": "2026-12-17T17:24:48.941Z",
+  "passed": true,
+  "scenarios": [
+    "typedef",
+    "matching tag",
+    "mismatched tag",
+    "enum",
+    "parameter rename",
+    "formal argument scope",
+    "nested block scope",
+    "literal/comment preservation",
+    "isolation",
+    "String snapshot",
+    "manual guidance"
+  ],
+  "automaticChangesRequirePreview": true
+}

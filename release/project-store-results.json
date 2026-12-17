@@ -1,0 +1,20 @@
+{
+  "application": "UBI Forge 1.2 Project Store",
+  "runAt": "2026-12-17T17:24:45.744Z",
+  "passed": true,
+  "scenarios": [
+    "persistence",
+    "statuses",
+    "duplication",
+    "snapshot deduplication",
+    "diff",
+    "ZIP UTF-16LE",
+    "independent imports",
+    "duplicate file names",
+    "deletion"
+  ],
+  "blocksInFirstArchive": 3,
+  "independentImports": 3,
+  "uniqueBlocksAfterReimport": 6,
+  "snapshots": 2
+}
